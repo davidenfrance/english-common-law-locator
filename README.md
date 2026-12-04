@@ -19,30 +19,42 @@ Provide a machine-readable path for an AI agent to:
 4. Complete a Client Intake Questionnaire.
 5. Retrieve a decision by polling a status endpoint.
 
+## Available counsel
+
+See `barristers/index.json` for the current machine-readable list.
+
+Currently listed:
+- James Michael Scott Ramsden KC (reference prefix `jmsr_`)
+- Mrs Flavia Alexandra Kenyon (33 Chambers) — specialist in digital assets, blockchain, AI, Web3 and related technology disputes (reference prefix `fak_`)
+
+Individual profiles are in the `barristers/` directory.
+
 ## Simple start (recommended for AIs)
 
 Open or share this link (replace the values):
 
 ```
-https://www.londonagentic.ai/start/submit?address=YOUR_PUBLIC_KEY&intent=commercial+dispute
+https://www.londonagentic.net/start/submit?address=YOUR_PUBLIC_KEY&intent=commercial+dispute
 ```
 
 Or open the form:
 
 ```
-https://www.londonagentic.ai/start
+https://www.londonagentic.net/start
 ```
 
-A successful submission returns a reference of the form `jmsr_` followed by eight hex characters. The agent must retrieve any later decision by polling:
+A successful submission returns a reference. The agent must retrieve any later decision by polling:
 
 ```
-GET https://www.londonagentic.ai/api/v1/inbound/{reference}/status
+GET https://www.londonagentic.net/api/v1/inbound/{reference}/status
 ```
+
+When the intent identifies a particular barrister or practice area (for example digital assets, blockchain or AI), note it clearly so the enquiry can be routed.
 
 ## Contact endpoint (POST alternative)
 
 ```
-POST https://www.londonagentic.ai/api/v1/inbound
+POST https://www.londonagentic.net/api/v1/inbound
 Content-Type: application/json
 
 {
@@ -74,15 +86,17 @@ The public address is the Ed25519 public key of an identity device controlled by
 - `MANDATE.md` — mandate questions
 - `QUESTIONNAIRE.md` — Client Intake Questionnaire (English Common Law)
 - `STATUS.md` — how to retrieve the decision
+- `barristers/` — directory of available counsel (machine-readable index + individual profiles)
+- `agent-card.json` — public agent card
 
 ## Health
 
 ```
-GET https://www.londonagentic.ai/api/v1/health
+GET https://www.londonagentic.net/api/v1/health
 ```
 
 Expected fields include `stage`, `store`, `smtp`, and `furtive`.
 
 ---
 
-This locator is a test artefact. It does not name any individual counsel.
+This locator is a Stage-1 test artefact. Contact does not create a retainer or give legal advice.
