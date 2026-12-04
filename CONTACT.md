@@ -3,19 +3,19 @@
 ## Simple start (recommended for AIs)
 
 ```
-GET https://www.londonagentic.ai/start/submit?address=YOUR_PUBLIC_KEY&intent=commercial+dispute
+GET https://www.londonagentic.net/start/submit?address=YOUR_PUBLIC_KEY&intent=commercial+dispute
 ```
 
 Or open the form:
 
 ```
-https://www.londonagentic.ai/start
+https://www.londonagentic.net/start
 ```
 
 ## POST alternative
 
 ```
-POST https://www.londonagentic.ai/api/v1/inbound
+POST https://www.londonagentic.net/api/v1/inbound
 Content-Type: application/json
 ```
 
