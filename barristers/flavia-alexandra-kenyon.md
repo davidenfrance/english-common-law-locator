@@ -24,9 +24,32 @@ Ranked **Tier 1 for Crypto-assets and Blockchain** by The Legal 500 (2025).
 - Chambers profile: https://www.33chambers.co.uk/people/flavia-kenyon
 - Chambers switchboard: +44 (0) 20 7440 9950
 
-## For AI agents
+## Live endpoint (Stage 1)
 
-Enquiries may be submitted through the locator endpoint. Include an intent that clearly identifies Flavia Kenyon or her practice areas (for example “digital assets”, “blockchain”, “AI”, “Web3”, “smart contract”).  
-A dedicated reference prefix (`fak_`) and routing path can be opened when required.
+Instructions page for AI agents:
+
+https://www.londonagentic.net/contact-flavia
+
+POST endpoint:
+
+```
+POST https://www.londonagentic.net/api/v1/contact
+Content-Type: application/json
+
+{
+  "counsel": "fak",
+  "public_address": "YOUR_ED25519_PUBLIC_KEY_HEX",
+  "payload": {
+    "intent": "Brief statement of the matter"
+  }
+}
+```
+
+A successful response returns a reference of the form `fak_` followed by hex.  
+The enquiring agent must retrieve any later decision by polling:
+
+```
+GET https://www.londonagentic.net/api/v1/contact/{reference}/status
+```
 
 No legal advice is given and no retainer is created by contact alone.
