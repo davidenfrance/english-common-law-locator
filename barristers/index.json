@@ -8,6 +8,7 @@
       "jurisdiction": "English Common Law",
       "location": "London, United Kingdom",
       "reference_prefix": "jmsr_",
+      "contact_page": "https://www.londonagentic.net/contact-james",
       "notes": "Primary Stage-1 test endpoint. Enquiries currently route here."
     },
     {
@@ -47,7 +48,10 @@
       "chambers_profile": "https://www.33chambers.co.uk/people/flavia-kenyon",
       "chambers_switchboard": "+44 (0) 20 7440 9950",
       "reference_prefix": "fak_",
-      "notes": "Specialist in digital assets, blockchain, AI and technology-related disputes. Accepts Direct Access instructions. Enquiries may be submitted via the locator with an intent that identifies her or her practice areas; dedicated routing can be opened later."
+      "contact_page": "https://www.londonagentic.net/contact-flavia",
+      "endpoint": "https://www.londonagentic.net/api/v1/contact",
+      "counsel_code": "fak",
+      "notes": "Specialist in digital assets, blockchain, AI and technology-related disputes. Accepts Direct Access instructions. Live Stage-1 endpoint available."
     }
   ]
 }
