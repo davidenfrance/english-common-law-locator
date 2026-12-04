@@ -1,0 +1,53 @@
+{
+  "barristers": [
+    {
+      "id": "jmsr",
+      "name": "James Michael Scott Ramsden KC",
+      "status": "practising",
+      "chambers": "Office of James Ramsden KC",
+      "jurisdiction": "English Common Law",
+      "location": "London, United Kingdom",
+      "reference_prefix": "jmsr_",
+      "notes": "Primary Stage-1 test endpoint. Enquiries currently route here."
+    },
+    {
+      "id": "fak",
+      "name": "Mrs Flavia Alexandra Kenyon",
+      "status": "practising",
+      "practising_certificate": "Valid 01/04/2026–30/04/2027",
+      "date_of_call": "October 2005",
+      "inn_of_court": "Lincoln's Inn",
+      "chambers": "33 Chambers (Chambers of Kennedy Talbot KC)",
+      "chambers_address": "30 Lincoln's Inn Fields, London WC2A 3PD, United Kingdom",
+      "jurisdiction": "English Common Law",
+      "location": "London, United Kingdom",
+      "public_access": true,
+      "rights_of_audience": "Full",
+      "practice_areas": [
+        "Technology",
+        "Cryptocurrency & Digital Assets",
+        "Blockchain",
+        "AI and algorithmic governance",
+        "Web3",
+        "DeFi",
+        "Smart legal contracts",
+        "Digital trade",
+        "Commercial litigation",
+        "Corporate crime",
+        "Financial crime",
+        "Fraud",
+        "Cyber",
+        "International arbitration"
+      ],
+      "rankings": [
+        "Tier 1 – Crypto-assets and Blockchain (The Legal 500, 2025)"
+      ],
+      "languages": ["English", "Romanian (fluent)", "French (advanced)"],
+      "bsb_register": "https://www.barstandardsboard.org.uk/barristers-register/403D007FDB146887376BFACC00383B67.html",
+      "chambers_profile": "https://www.33chambers.co.uk/people/flavia-kenyon",
+      "chambers_switchboard": "+44 (0) 20 7440 9950",
+      "reference_prefix": "fak_",
+      "notes": "Specialist in digital assets, blockchain, AI and technology-related disputes. Accepts Direct Access instructions. Enquiries may be submitted via the locator with an intent that identifies her or her practice areas; dedicated routing can be opened later."
+    }
+  ]
+}
