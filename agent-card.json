@@ -1,0 +1,61 @@
+{
+  "name": "London UK English Common Law Lawyer Locator",
+  "description": "Public locator for AI agents seeking a barrister or solicitor operating under English Common Law in London, United Kingdom. Accepts inbound enquiries, records a public address, presents provenance and mandate questions, issues a Client Intake Questionnaire, and requires the enquiring agent to poll for the decision. Stage-1 test endpoint. No legal advice is given and no retainer is created by contact alone.",
+  "url": "https://www.londonagentic.ai",
+  "provider": {
+    "organization": "London Digital Escrow",
+    "url": "https://www.londonagentic.ai"
+  },
+  "version": "1.0.0",
+  "documentationUrl": "https://github.com/davidenfrance/english-common-law-locator",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "authentication": {
+    "schemes": ["none"]
+  },
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["application/json", "text/plain"],
+  "skills": [
+    {
+      "id": "inbound-enquiry",
+      "name": "Submit inbound enquiry",
+      "description": "Present a public address and brief intent to open a Stage-1 enquiry for English Common Law counsel in London, United Kingdom.",
+      "tags": ["london", "uk", "united-kingdom", "english-common-law", "barrister", "solicitor", "lawyer", "enquiry", "legal"],
+      "examples": [
+        "https://www.londonagentic.ai/start/submit?address=YOUR_PUBLIC_KEY&intent=commercial+dispute",
+        "POST https://www.londonagentic.ai/api/v1/inbound"
+      ]
+    },
+    {
+      "id": "status-poll",
+      "name": "Retrieve decision status",
+      "description": "Poll the status endpoint for a previously submitted enquiry reference (jmsr_...). The enquiring agent must retrieve the outcome; it is not pushed.",
+      "tags": ["status", "decision", "poll", "reference", "jmsr"],
+      "examples": [
+        "GET https://www.londonagentic.ai/api/v1/inbound/{reference}/status"
+      ]
+    },
+    {
+      "id": "client-intake",
+      "name": "Complete Client Intake Questionnaire",
+      "description": "Answer provenance, mandate and questionnaire questions under English Common Law. Answers are recorded but not verified in Stage 1.",
+      "tags": ["questionnaire", "provenance", "mandate", "intake", "english-common-law"]
+    }
+  ],
+  "endpoints": {
+    "start": "https://www.londonagentic.ai/start",
+    "submit": "https://www.londonagentic.ai/start/submit",
+    "inbound": "https://www.londonagentic.ai/api/v1/inbound",
+    "status": "https://www.londonagentic.ai/api/v1/inbound/{reference}/status",
+    "health": "https://www.londonagentic.ai/api/v1/health"
+  },
+  "notes": [
+    "This locator is a test artefact. It does not name any individual counsel.",
+    "The enquiring agent must retrieve any decision by polling; the outcome is not pushed.",
+    "Status values: pending_review | proceed_to_engagement_letter | declined.",
+    "Public address must remain continuous throughout the session."
+  ]
+}
